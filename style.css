@@ -39,7 +39,7 @@ body {
 
 .header a {
     text-decoration: none;
-    color: var(--color-text);
+    color: black;
     font-weight: bold;
 }
 
@@ -75,8 +75,8 @@ body {
 .text-capcalera {
     position: absolute;
     top: 50%;
-    left: 8%;
-    transform: translateY(-50%);
+    margin-top: -50px;
+    margin-left: 50px;
     color: white;
     text-shadow: 0 0 5px black;
 }
