@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Maquetació</title>
+</head>
+<body>
+<div class="header">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#nosaltres">Nosaltres</a></li>
+                <li><a href="#carta">Carta</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+            </ul>
+        </nav>
+    </header>
+</div>
+
+<a href="#reserva" class="btn-reserva">Reservar</a>
+<main>
+    <section class="capcalera">
+        <img src="img/cabezal.webp" alt="Vista restaurant">
+        <div class="text-capcalera">
+            <h1>Resturant <strong>chen</strong></h1>
+            <p>Texto</p>
+        </div>
+    </section>
+
+    <section id="nosaltres" class="nosaltres">
+        <h2>Sobre nosaltres</h2>
+
+        <div class="nosaltres-grid">
+            <img src="img/contorno1.jpg" alt="Interior del restaurant" class="rounded">
+            <p>Lorem ipsum dolor sit amet...</p>
+            <p>Lorem ipsum dolor sit amet...</p>
+            <img src="img/contorno2.jpg" alt="Cuina del restaurant" class="rounded">
+        </div>
+    </section>  
+
+    <section id="carta" class="carta">
+        <h2>Carta</h2>
+        <div class="carta-grid">
+            <div class="intro">
+                <h3>Menú</h3>
+                <p>TEXTO</p>
+            </div>
+            
+            <div class="menu1">
+                <h3>Menú 1</h3>    
+                <h4>Contingut</h4>
+                <p>TEXTO</p>
+                <div class="plat">
+                    <img src="img/entrantes.jpg" alt="Entrants">
+                    <span class="overlay">Entrants</span>
+                </div>
+                <div class="plat">
+                    <img src="img/pasta.jpg" alt="Pasta">
+                    <span class="overlay">Pasta</span>
+                </div>
+            </div>
+
+            <div class="menu2">
+                <h3>Menú 2</h3>
+                <h4>Contingut</h4>
+                <p>TEXTO</p>    
+                <div class="plat">
+                    <img src="img/ensalada.jpg" alt="Amanida">
+                    <span class="overlay">Amanida</span>
+                </div>
+
+                <div class="plat">
+                    <img src="img/pez.jpg" alt="Peix">
+                    <span class="overlay">Peix</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galeria" class="galeria">
+        <h2>Galeria d’imatges</h2>
+        <div class="galeria-flex">
+            <img src="img/gal1.webp" alt="Imatge 1" class="oscuro">
+            <img src="img/gal2.avif" alt="Imatge 2">
+            <img src="img/gal3.webp" alt="Imatge 3">
+            <img src="img/gal4.webp" alt="Imatge 4" class="oscuro">
+            <img src="img/gal5.jpg" alt="Imatge 5" class="oscuro">
+            <img src="img/gal6.jpg" alt="Imatge 6">
+            <img src="img/gal7.jpg" alt="Imatge 7">
+            <img src="img/gal8.avif" alt="Imatge 8" class="oscuro">
+        </div>
+    </section>
+
+    <section id="reserva" class="reserva">
+        <h2>Reserva</h2>
+        <form>
+            <label for="nom">Nom</label>
+            <input id="nom" type="text" required>
+
+            <label for="persones">Número de persones</label>
+            <input id="persones" type="number" min="1" required>
+
+            <label for="data">Data</label>
+            <input id="data" type="date" required>
+
+            <label for="hora">Hora</label>
+            <input id="hora" type="time" required>
+
+            <label for="desc">Descripció</label>
+            <textarea id="desc"></textarea>
+
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+</main>
+
+<footer class="footer">
+    <img src="img/logo.png" alt="Logotip" class="logo">
+
+    <div class="contacte">
+        <p><span class="material-icons">mail</span> 2526_junbo.chen@iticbcn.cat</p>
+        <p><span class="material-icons">call</span> 999999999</p>
+    </div>
+</footer>
+
+</body>
+</html>
