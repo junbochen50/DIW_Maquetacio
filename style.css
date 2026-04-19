@@ -240,3 +240,154 @@ button {
     width: 4rem;
 }
 
+/*Mobil*/
+@media (max-width: 576px) {
+    /* HEADER */
+    .header ul {
+        justify-content: center;
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+
+    .header a {
+        font-size: 0.9rem;
+    }
+
+    /* CAPÇALERA */
+    .capcalera img {
+        height: 35vh;
+    }
+
+    .text-capcalera {
+        top: 60%;
+        margin-top: -30px;
+        margin-left: 20px;
+        font-size: 1rem;
+    }
+
+    /* SOBRE NOSALTRES */
+    .nosaltres {
+        padding: 1.5rem 5%;
+    }
+
+    .nosaltres-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    /* CARTA */
+    .carta {
+        padding: 1.5rem 5%;
+    }
+
+    .carta-grid {
+        grid-template-areas:
+            "intro"
+            "menu1"
+            "menu2";
+    }
+
+    .plat img {
+        height: 150px;
+    }
+
+    /* GALERIA */
+    .galeria {
+        padding: 1.5rem 5%;
+    }
+
+    .galeria-flex img {
+        width: 100%;
+        height: 10rem;
+    }
+
+    /* FORMULARI */
+    .reserva {
+        padding: 1.5rem 5%;
+    }
+
+    /* FOOTER */
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .footer .logo {
+        display: none;
+    }
+}
+
+/*Tablet */
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .header ul {
+        justify-content: flex-end;
+        gap: 1.5rem;
+        padding: 0.8rem;
+    }
+
+    /* CAPÇALERA */
+    .capcalera img {
+        height: 45vh;
+    }
+
+    .text-capcalera {
+        top: 55%;
+        margin-top: -40px;
+        margin-left: 30px;
+        font-size: 1.2rem;
+    }
+
+    /* SOBRE NOSALTRES */
+    .nosaltres {
+        padding: 2rem 8%;
+    }
+
+    .nosaltres-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    /* CARTA */
+    .carta {
+        padding: 2rem 8%;
+    }
+
+    .carta-grid {
+        grid-template-areas:
+            "intro intro"
+            "menu1 menu2";
+    }
+
+    .plat img {
+        height: 160px;
+    }
+
+    /* GALERIA */
+    .galeria {
+        padding: 2rem 8%;
+    }
+
+    .galeria-flex img {
+        width: 12rem;
+        height: 9rem;
+    }
+
+    /* FORMULARI */
+    .reserva {
+        padding: 2rem 8%;
+    }
+
+    /* FOOTER */
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .footer .logo {
+        display: none;
+    }
+}
