@@ -391,3 +391,88 @@ button {
         display: none;
     }
 }
+
+/*RA4*/
+.galeria-flex img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+    overflow: hidden; 
+}
+
+.galeria-flex img:hover {
+    transform: scale(1.1) rotate(3deg); 
+    filter: grayscale(100%);
+}
+.text-capcalera {
+    opacity: 0;
+    animation: capcaleraAnim 2.5s ease forwards;
+}
+@keyframes capcaleraAnim {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+        color: orange;
+    }
+    50% {
+        opacity: 0.6;
+        transform: translateY(10px);
+        color: #ffb347;
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        color: white;
+    }
+}
+
+/*Animacio*/
+
+.btn-reserva {
+    animation: botoPulse 3s infinite;
+}
+
+@keyframes botoPulse {
+    0%   { transform: scale(1);   opacity: 1; background: var(--color-principal); }
+    25%  { transform: scale(1.05); opacity: 0.9; background: #c9970d; }
+    50%  { transform: scale(1);   opacity: 1; background: var(--color-principal); }
+    75%  { transform: scale(1.05); opacity: 0.9; background: #c9970d; }
+    100% { transform: scale(1);   opacity: 1; background: var(--color-principal); }
+}
+
+/* video*/
+.video-container {
+    position: relative;
+    max-width: 800px;
+    height: 350px;
+    margin: 0 auto;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/*controls*/
+.controls {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem;
+}
+
+.controls span {
+    font-size: 2.5rem;
+    color: white;
+    cursor: pointer;
+    transition: filter 0.3s;
+}
+
+.controls span:hover {
+    filter: drop-shadow(0 0 5px white);
+}

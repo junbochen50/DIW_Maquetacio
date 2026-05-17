@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <title>Maquetació</title>
 </head>
 <body>
@@ -94,6 +95,22 @@
         </div>
     </section>
 
+    <section id="videos" class="videos">
+        <h2>Videos del restaurant</h2>
+
+        <div class="video-container">
+            <video id="video" muted>
+                <source src="videos/video.mp4" type="video/mp4">
+            </video>
+            <div class="controls">
+                <span id="play" class="material-icons">play_circle</span>
+                <span id="pause" class="material-icons">pause_circle_filled</span>
+                <span id="vol" class="material-icons">volume_up</span>
+                <span id="mute" class="material-icons">volume_off</span>
+            </div>
+        </div>
+    </section>
+
     <section id="reserva" class="reserva">
         <h2>Reserva</h2>
         <form>
@@ -115,6 +132,7 @@
             <button type="submit">Reservar</button>
         </form>
     </section>
+
 </main>
 
 <footer class="footer">
@@ -125,6 +143,7 @@
         <p><span class="material-icons">call</span> 999999999</p>
     </div>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
+
